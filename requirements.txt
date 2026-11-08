@@ -1,0 +1,10 @@
+# Install a PyTorch build compatible with your CUDA/runtime first:
+# https://pytorch.org/get-started/locally/
+torch
+torchvision
+einops
+tqdm
+wandb
+clean-fid
+Pillow
+matplotlib
